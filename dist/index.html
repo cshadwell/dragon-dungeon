@@ -1,25 +1,13 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141414"><title>Dungeon of the Nameless Dragon</title><link rel="stylesheet" href="style.css?v=351d764579df"><link rel="stylesheet" href="iron-brass.css?v=351d764579df"><link rel="stylesheet" href="opening-scene.css?v=351d764579df"><link rel="stylesheet" href="audio-entry.css?v=351d764579df"><link rel="stylesheet" href="secret-chamber.css?v=351d764579df"></head><body class="title-open dungeon-ui">
-<section id="title-screen" hidden aria-label="Dungeon of the Nameless Dragon title screen">
-<div class="title-stage"><canvas id="title-art" width="480" height="360" role="img" aria-label="Dungeon of the Nameless Dragon. Torchlit stone arches lead toward green dragon eyes in the darkness."></canvas>
-<div class="title-entry"><div class="title-choices"><button id="title-enter">New Game</button><button id="title-resume" disabled>Resume Game</button></div><p id="title-status" role="status"></p></div></div>
-</section>
-<header><a class="brand" href="./">DRAGON DUNGEON</a><span class="tag">ENCOUNTER ROOMS / 12</span></header>
-<main class="console"><section class="viewport frame" aria-label="Dungeon view"><div id="scene" class="scene"></div><div class="hud"><span id="direction"></span><span id="health" aria-label="Health"></span></div></section>
-<section class="cartography frame" aria-label="Explored dungeon"><div id="live-map"></div><div class="map-status"><span>EXPLORED AREA</span><span>▲ YOU</span></div></section>
-<section class="narrative frame" aria-label="Story and choices"><p id="message" role="status"></p><dialog id="modal" aria-labelledby="modal-title"><div class="modal-head"><p class="eyebrow" id="modal-label"></p><button id="close" aria-label="Close panel">✕</button></div><h2 id="modal-title"></h2><div id="modal-body"></div></dialog></section>
-<aside class="command frame" aria-label="Controls and menus"><div id="encounter-controls" hidden aria-label="Encounter actions"></div><div class="control-area">
-  <div class="movement-pad" aria-label="Movement and interaction">
-    <button type="button" data-action="forward" aria-label="Move forward"><span class="pad-arrow" aria-hidden="true"></span></button>
-    <button type="button" data-action="left" aria-label="Turn left"><span class="pad-arrow" aria-hidden="true"></span></button>
-    <button type="button" id="space-action" aria-label="Interact">Space Bar</button>
-    <button type="button" data-action="right" aria-label="Turn right"><span class="pad-arrow" aria-hidden="true"></span></button>
-    <button type="button" data-action="back" aria-label="Step backward"><span class="pad-arrow" aria-hidden="true"></span></button>
-  </div>
-</div>
-<div class="toolbar">
-  <button type="button" id="journal">Journal</button>
-  <button type="button" id="dungeon-music-toggle" aria-pressed="false">Sound On</button>
-  <button type="button" id="reset">New Game</button>
-  <button type="button" id="dragon-return" hidden>Return to dragon</button>
-  <button type="button" id="earned-name" hidden>Earned name</button>
-</div><div class="save" role="status" hidden><span class="dot"></span><span id="storage"></span></div></aside></main><div id="door-fade" hidden aria-hidden="true"></div><footer>LOCAL PROTOTYPE · Full maze adventure · Guardians placed · Dragon name reveal</footer><script type="module" src="boot.js?v=351d764579df"></script></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17110c"><title>Dungeon of the Nameless Dragon</title>
+<style>
+:root{color-scheme:dark;font-family:Georgia,'Times New Roman',serif;color:#f2e5cb;background:#17110c}*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;padding:24px 18px;background:radial-gradient(ellipse at top,#382719,#17110c 70%)}[hidden]{display:none!important}main{max-width:580px;width:100%;border:1px solid #957347;border-radius:16px;padding:clamp(22px,5vw,40px);box-shadow:inset 0 1px #c6a16e33,0 12px 40px #0005}h1{font-size:clamp(26px,6vw,36px);line-height:1.15;margin:8px 0 20px;color:#efcf92}h2{font-size:20px;margin:26px 0 8px}p,li{font-size:17px;line-height:1.55}ol{padding-left:23px}li{padding-left:3px;margin:6px 0}.game-title{font-size:14px;letter-spacing:.08em;color:#c4a577;margin:0}label{display:block;margin:22px 0 8px;font-size:16px}input{display:block;width:100%;min-width:0;background:#0e0b08;color:#f2e5cb;border:1px solid #92764d;border-radius:7px;padding:12px;font:14px/1.4 system-ui}button{font:600 16px/1.3 system-ui;color:#f8e7c7;background:#4c3420;border:1px solid #bc965c;border-radius:8px;min-height:48px;padding:12px 18px;cursor:pointer}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}button:hover{background:#664728}:focus-visible{outline:3px solid #ffdb8f;outline-offset:3px}.note{color:#cbbda6;font-size:15px}#share-status{min-height:1.5em;color:#eed49c;font:15px/1.5 system-ui;margin-bottom:0}
+</style>
+<script src="device-gate.js?v=665ab99dba58" data-entry="landing"></script></head>
+<body><main id="device-message" hidden aria-labelledby="device-heading"><p class="game-title">Dungeon of the Nameless Dragon</p><h1 id="device-heading">Continue your adventure on a larger screen</h1>
+<p>This puzzle is designed for an <strong>iPad, laptop, or desktop computer</strong>. Phones are not supported because the sound and controls may not work reliably.</p>
+<h2>Using an iPhone? Send this page to your iPad or Mac</h2><ol><li>Open this page in <strong>Safari</strong> if it opened inside a QR scanner.</li><li>Tap Safari’s <strong>Share</strong> button, then <strong>AirDrop</strong>.</li><li>Select your nearby iPad or Mac and open the link there.</li></ol>
+<p>For a Windows computer or another device, copy the link and send it using Messages, email, or your preferred app.</p>
+<label for="puzzle-link">Your puzzle link</label><input id="puzzle-link" type="url" readonly aria-label="Your puzzle link" spellcheck="false"><div class="actions"><button id="copy-link" type="button">Copy Link</button><button id="share-link" type="button" hidden>Share Link</button></div><p id="share-status" role="status" aria-live="polite"></p>
+<p class="note">Open the link on your larger device to begin. Your progress will be saved in that browser.</p></main>
+<noscript><main><h1>JavaScript is needed</h1><p>Open this same address on an iPad, laptop, or desktop with JavaScript enabled to continue your adventure.</p></main></noscript></body></html>

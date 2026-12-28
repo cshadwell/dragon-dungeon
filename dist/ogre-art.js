@@ -1,4 +1,4 @@
-import {ogreSprites} from './ogre-sprite-data.js?v=351d764579df';
+import {ogreSprites} from './ogre-sprite-data.js?v=665ab99dba58';
 // Original supplied transparent Ogre sprites over the chamber scene.
 // Original code-drawn chipped red masonry, using the supplied stock preview as palette/style reference.
 function redBricks(){

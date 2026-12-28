@@ -1,4 +1,4 @@
-import {animateTitle} from './title-effects.js?v=351d764579df';
+import {animateTitle} from './title-effects.js?v=665ab99dba58';
 const $=id=>document.getElementById(id),music=$('entry-music'),canvas=$('title-art'),art=new Image();
 music.volume=.4;music.loop=false;
 let mode='entry',busy=false,stopEffects=()=>{},wasPlaying=false;

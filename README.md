@@ -51,3 +51,7 @@ This creates an **unpublished** copy in ignored `build/`, omitting historical ap
 Main-app development previews do not write to player saves. The prepared dragon preview seeds completed lessons only in its isolated in-memory state.
 
 Approved assets must retain their reviewed bytes,pose numbers and native pixel density. See [CHARACTER_ART.md](CHARACTER_ART.md) and [ROOM_ART.md](ROOM_ART.md).
+
+## Supported devices
+
+The existing QR and repository URL open a lightweight device-entry page. Phones receive AirDrop, native Share Link (when supported), and Copy Link instructions before game artwork/audio load. iPads and computers continue automatically to `play.html` in the same directory, preserving the query/fragment and existing origin-based saved progress. The playable page checks direct phone visits too. Detection uses device signals and physical screen dimensions, not browser window size; it is a compatibility gate, not a security boundary. No visitor tracking or new storage is added.

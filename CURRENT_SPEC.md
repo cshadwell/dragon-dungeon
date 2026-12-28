@@ -96,3 +96,7 @@ A saved dragon victory reveals the full maze atlas and all three guardian/dragon
 
 ## 2026-11-13 — Candle reset removed
 The supplied candle animation now plays once and holds its final frame rather than looping back into its zoom. Only the APNG animation control/play count and CRC changed; all 121 frame pixels, alpha, timing and size remain unchanged. Preparation tool reproduces play_count=1; hashes updated. Candle asset URL is versioned to avoid cached looping artwork. Melody cues, three-second hold and fade/navigation remain unchanged. 159 tests pass, including an explicit APNG play-count regression. Local only; not pushed.
+
+## Phone entry gate
+
+User-approved: phones are blocked, while iPads and computers remain supported. The original `/dragon-dungeon/` URL stays valid and routes allowed devices to `play.html`, preserving query/fragment and saved progress. The lightweight index loads no game art/audio. Phones see AirDrop/copy/share instructions, and direct playable-page links return phones to the gate. No gameplay, artwork, save schema, or audio behavior is changed. Release stamping now covers both entry HTML documents. Verification results are recorded with this change's final report.

@@ -1,6 +1,6 @@
-import {PRACTICE_NEXT} from './ogre-attack-model.js?v=351d764579df';
-import {DEFENCE_DEFAULTS,DEFENCE_STAGES} from './elf-defence-model.js?v=351d764579df';
-import {STAGES,shuffle,makeRound,COLORS} from './wizard-mind-model.js?v=351d764579df';
+import {PRACTICE_NEXT} from './ogre-attack-model.js?v=665ab99dba58';
+import {DEFENCE_DEFAULTS,DEFENCE_STAGES} from './elf-defence-model.js?v=665ab99dba58';
+import {STAGES,shuffle,makeRound,COLORS} from './wizard-mind-model.js?v=665ab99dba58';
 export const DRAGON_ROUNDS=Object.freeze([
  Object.freeze({goals:Object.freeze([4,6,5]),attack:PRACTICE_NEXT,defence:Object.freeze({...DEFENCE_DEFAULTS,...DEFENCE_STAGES[1]}),mind:STAGES[1],mindStage:1}),
  Object.freeze({goals:Object.freeze([5,8,6]),attack:Object.freeze({passMs:1000,targetWidth:.10}),defence:Object.freeze({...DEFENCE_DEFAULTS,...DEFENCE_STAGES[2]}),mind:STAGES[2],mindStage:2}),

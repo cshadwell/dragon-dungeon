@@ -1,7 +1,7 @@
-import {startCandleCelebration,prefetchCandleCelebration,CANDLE_POSITIONS} from './secret-celebration.js?v=351d764579df';
-import {SamplePiano} from './secret-sample-piano.js?v=351d764579df';
-import {PIANO_SETTINGS} from './secret-piano-settings.js?v=351d764579df';
-import {createMelodyEntry,FINALE_URL} from './secret-passage-model.js?v=351d764579df';
+import {startCandleCelebration,prefetchCandleCelebration,CANDLE_POSITIONS} from './secret-celebration.js?v=665ab99dba58';
+import {SamplePiano} from './secret-sample-piano.js?v=665ab99dba58';
+import {PIANO_SETTINGS} from './secret-piano-settings.js?v=665ab99dba58';
+import {createMelodyEntry,FINALE_URL} from './secret-passage-model.js?v=665ab99dba58';
 export const WRONG_MELODY_MESSAGE="Hmmmm. That doesn't sound quite right.";
 export function openSecretChamber({unlocked=false,muted=false,onUnlock=()=>true,onClose=()=>{},navigate=url=>location.assign(url),celebrationFactory=startCandleCelebration}={}){
  const overlay=document.createElement('section');overlay.className='secret-chamber';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','Hidden piano chamber');

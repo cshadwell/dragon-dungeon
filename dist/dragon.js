@@ -1,4 +1,4 @@
-import {SHIELD} from './ogre.js?v=351d764579df';import {LENS} from './wizard.js?v=351d764579df';import {SEAL} from './queen.js?v=351d764579df';
+import {SHIELD} from './ogre.js?v=665ab99dba58';import {LENS} from './wizard.js?v=665ab99dba58';import {SEAL} from './queen.js?v=665ab99dba58';
 export const DRAGON='4,2';
 // Approved final name from the supplied golden plaque.
 export const NAME_CONFIG={name:'CHAZ',placeholder:false};

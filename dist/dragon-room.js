@@ -1,13 +1,13 @@
-import {playClosingScene} from './closing-scene.js?v=351d764579df';
-import {installDialogueLayout} from './dialogue-layout.js?v=351d764579df';
-import {DRAGON_OPENING} from './dialogue-copy.js?v=351d764579df';
-import {createImageLoader,recoverArtwork} from './image-loader.js?v=351d764579df';
-import {createEndingAudio} from './ending-audio.js?v=351d764579df';
-import {dragonGaugeFrame} from './dragon-warmup-model.js?v=351d764579df';
-import {setupDragonWarmup} from './dragon-warmup.js?v=351d764579df';
-import {getCharacterPose} from './character-art.js?v=351d764579df';
-import {getRoomArt} from './room-art.js?v=351d764579df';
-import {setupRoomControls} from './encounter-console.js?v=351d764579df';
+import {playClosingScene} from './closing-scene.js?v=665ab99dba58';
+import {installDialogueLayout} from './dialogue-layout.js?v=665ab99dba58';
+import {DRAGON_OPENING} from './dialogue-copy.js?v=665ab99dba58';
+import {createImageLoader,recoverArtwork} from './image-loader.js?v=665ab99dba58';
+import {createEndingAudio} from './ending-audio.js?v=665ab99dba58';
+import {dragonGaugeFrame} from './dragon-warmup-model.js?v=665ab99dba58';
+import {setupDragonWarmup} from './dragon-warmup.js?v=665ab99dba58';
+import {getCharacterPose} from './character-art.js?v=665ab99dba58';
+import {getRoomArt} from './room-art.js?v=665ab99dba58';
+import {setupRoomControls} from './encounter-console.js?v=665ab99dba58';
 installDialogueLayout();
 
 const integrated=window.parent!==window;

@@ -1,7 +1,7 @@
-import {DRAGON,freshDragon,dragonAct,missing,NAME_CONFIG} from './dragon.js?v=351d764579df';
-import {QUEEN,SEAL,queenNotes,freshQueen,queenAct} from './queen.js?v=351d764579df';
-import {WIZARD,LENS,wizardNotes,freshWizard,wizardAct} from './wizard.js?v=351d764579df';
-import {SHIELD,lessons,notes} from './ogre.js?v=351d764579df';
+import {DRAGON,freshDragon,dragonAct,missing,NAME_CONFIG} from './dragon.js?v=665ab99dba58';
+import {QUEEN,SEAL,queenNotes,freshQueen,queenAct} from './queen.js?v=665ab99dba58';
+import {WIZARD,LENS,wizardNotes,freshWizard,wizardAct} from './wizard.js?v=665ab99dba58';
+import {SHIELD,lessons,notes} from './ogre.js?v=665ab99dba58';
 export const VERSION = 1;
 export const CONTENT = 'dragon-1';
 export const DIRS = [[0,-1],[1,0],[0,1],[-1,0]];
